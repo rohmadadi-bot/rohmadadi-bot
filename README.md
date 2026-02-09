@@ -1,37 +1,54 @@
-# 🚀 Optimis Jualan: All-in-One Business Suite
+# 🚀 Android, iOS, and Web Application Developer
 
-A high-performance, multi-platform solution designed to empower SMEs. Built with Flutter to provide a seamless experience across Mobile and Web, integrated with a robust hybrid infrastructure.
+Professional multi-platform engineer specializing in building high-performance, scalable solutions. I transform complex business requirements into seamless digital experiences across mobile and web platforms.
 
-## 📱 Platforms & Deployment
-- **Mobile:** Native builds for **Android** and **iOS**.
-- **Web:** Fully responsive dashboard deployed on **Cloud Hosting** [Link Demo Kamu].
-- **Backend:** Hybrid architecture utilizing **Cloud VPS** and **Private NAS** for secure data storage.
+## 📱 Platforms & Expertise
+- **Mobile Development:** Native-performance applications for **Android** and **iOS**.
+- **Web Development:** Fully responsive, high-speed web dashboards and applications.
+- **Infrastructure:** Expert in managing **Cloud Hosting**, **VPS**, and **Hybrid Private NAS** environments.
 
 ## 🛠 Technical Stack
 - **Framework:** Flutter (Stable Channel)
 - **Language:** Dart
-- **State Management:** [Sebutkan: Riverpod / BLoC / Provider]
-- **Infrastructure:** - **Primary:** Cloud Hosting for public access.
-  - **Secondary:** Local Server (NAS) for private data synchronization.
-- **Tools:** Git, VS Code, macOS (M4 Silicon) for iOS builds.
+- **State Management:** Riverpod / BLoC / Provider (Pilih yang paling kamu kuasai)
+- **Deployment:** - **Cloud:** Pro-level deployment on Cloud Hosting/VPS.
+  - **Local:** Secure data synchronization via Private NAS.
+- **Environment:** Professional builds using **macOS (M4 Silicon)** and **Linux (Mint MATE)**.
 
-## ✨ Key Features
-- **Cross-Platform Sync:** Real-time data synchronization between Mobile apps and Web dashboard.
-- **Product Catalog:** Interactive digital catalog for easier sales sharing.
-- **Inventory Management:** Advanced stock tracking with automated low-stock alerts.
-- **Performance Optimized:** Minimal bundle size for web and smooth 60fps animations on mobile.
-
-## 🏗 Architecture
-This project follows **Clean Architecture** principles to ensure maintainability and scalability:
-- `lib/core`: Reusable components and utilities.
-- `lib/data`: Repository implementations and data sources.
-- `lib/domain`: Business logic and entities.
-- `lib/presentation`: UI widgets and state controllers.
-
-## 📸 Preview
-| Android & iOS | Web Dashboard |
-| :--- | :--- |
-| ![Mobile Screenshot](link-gambar-mobile) | ![Web Screenshot](link-gambar-web) |
+## ✨ Core Capabilities
+- **Single Codebase, Multiple Platforms:** Maximizing efficiency without compromising quality.
+- **Clean Architecture:** Ensuring maintainability and long-term project scalability.
+- **Real-time Synchronization:** Advanced data handling between mobile devices and web backends.
+- **Performance Optimized:** Achieving smooth 60fps animations and minimal web bundle sizes.
 
 ---
-*Developed by [Adi](https://github.com/rohmadadi-bot)*
+
+## 🏗 Featured Projects (Portfolio)
+
+### 🏪 Business Optimization Suite (Optimis Jualan)
+*A comprehensive ecosystem for SMEs featuring POS, Inventory, and Digital Catalog.*
+
+| | |
+|:---:|:---:|
+| <img src="assets/Optimis_Jualan/Optimis_1.png" width="350"> | <img src="assets/Optimis_Jualan/Optimis_2.png" width="350"> |
+| <img src="assets/Optimis_Jualan/Optimis_3.png" width="350"> | <img src="assets/Optimis_Jualan/Optimis_4.png" width="350"> |
+
+### 🏦 Financial Management System (BMT Al-Mukminin)
+*Secure and robust platform for specialized financial data and reporting.*
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="assets/BMT/BMT_1.png" width="220"> | <img src="assets/BMT/BMT_2.png" width="220"> | <img src="assets/BMT/BMT_3.png" width="220"> |
+| <img src="assets/BMT/BMT_4.png" width="220"> | <img src="assets/BMT/BMT_5.png" width="220"> | |
+
+---
+
+## 🏗 Architecture Principles
+I strictly follow **Clean Architecture** to keep the code decoupled and testable:
+- `lib/core`: Shared utilities and constants.
+- `lib/data`: Data sources and repository implementations.
+- `lib/domain`: Pure business logic and entities.
+- `lib/presentation`: UI components and state management.
+
+---
+*Let's build something great together. Connect with me on [Upwork](Link-Profil-Kamu) or [LinkedIn](Link-Profil-Kamu).*
